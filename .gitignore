@@ -1,0 +1,8 @@
+/config/*
+/data/*
+*.conf
+/conf*
+.env
+*.env
+*.venv/*
+*.venv

@@ -1,0 +1,16 @@
+datafed==3.0.0
+protobuf
+jupyter
+matplotlib
+numpy
+panel
+param
+python-dotenv
+flask
+pypdf2
+mutagen
+igor2
+h5py
+lxml
+hyperspy
+numba
