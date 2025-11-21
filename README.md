@@ -38,13 +38,20 @@ You can modify these paths according to your system setup:
 
 ### Globus container
 - Build globus container
-- docker build -t globus_container -f Dockerfile.globus-connect .
-- docker run -e DataPath="E:/globus_data/data" -e ConfigPath="E:/globus_data/config" -v "E:/globus_data/config:/home/gridftp/globus_config" -v "E:/globus_data/data:/home/gridftp/data" -it globus_container
-- docker run -e DataPath="E:/globus_data/data" -e ConfigPath="E:/globus_data/config" -v "E:/globus_data/config:/home/gridftp/globus_config" -v "E:/globus_data/data:/home/gridftp/data" -e START_GLOBUS="true" -it globus_container 
-- setup globus with login and endpoint
-
+```bash
+docker build -t globus_container -f Dockerfile.globus-connect .
+```
+```bash
+docker run -e DataPath="/mnt/wasabi/data" -e ConfigPath="/mnt/wasabi/config" -v "/mnt/wasabi/config:/home/gridftp/globus_config" -v "/mnt/wasabi/data:/home/gridftp/data" -it globus_container
+```
+```bash
+docker run -e DataPath="/mnt/wasabi/data" -e ConfigPath="/mnt/wasabi/config" -v "/mnt/wasabi/config:/home/gridftp/globus_config" -v "/mnt/wasabi/data:/home/gridftp/data" -e START_GLOBUS="true" -it globus_container 
+```
+setup globus with login and endpoint
+```bash
+docker-compose up --build 
+```
 ### Running whole application
-- docker-compose up --build 
 
 ## Directory Structure 
 ```

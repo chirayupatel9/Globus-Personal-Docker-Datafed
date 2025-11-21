@@ -19,7 +19,7 @@ with open(globus_key, "r") as file:
     print("Endpoint is:",content)
     ep=content
 print(f'os.environ:{ep}')
-pn.extension('material')
+# pn.extension('material')  # Material extension not recognized, using BootstrapTemplate instead
 pn.extension('jsoneditor')
 
 class DataFedApp(param.Parameterized):

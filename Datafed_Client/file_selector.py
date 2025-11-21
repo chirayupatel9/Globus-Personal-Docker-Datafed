@@ -14,7 +14,7 @@ from panel.io import PeriodicCallback
 from panel.util import fullpath
 from fnmatch import fnmatch
 
-pn.extension('material')
+# pn.extension('material')  # Material extension not recognized, removed to avoid warnings
 
 class FileSelector(CompositeWidget):
     directory = param.String(default=os.getcwd(), doc="The directory to explore.")
